@@ -136,7 +136,7 @@ nav = '''<nav class="guide-nav floating-nav" aria-label="Main navigation">
 
 announcement_bar = '''<aside class="editorial-top-announcement" aria-label="Product announcement">
 <span>FloatBoard 1.0 — 100% offline always-on-top floating notes &amp; clipboard manager.</span>
-<a href="/pricing">Get $5.99 lifetime license →</a>
+<a href="/pricing">Get $2.00 lifetime license →</a>
 </aside>'''
 
 sidebar_download_card = '''<div class="editorial-card-sidebar glass-cta-sidebar" aria-label="Download FloatBoard desktop app">
@@ -162,7 +162,7 @@ sidebar_download_card = '''<div class="editorial-card-sidebar glass-cta-sidebar"
 <a href="/download/" class="sidebar-cta-btn">Download Free App →</a>
 <div class="sidebar-guarantee-row">
 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-<span>100% Offline · $5.99 Lifetime · No Subscriptions</span>
+<span>100% Offline · $2.00 Lifetime · No Subscriptions</span>
 </div>
 </div>'''
 
@@ -171,7 +171,7 @@ incontent_dark_card = '''<div class="editorial-dark-card" aria-label="Product sh
 <p class="editorial-dark-sub">Stop paying the Alt-Tab tax. Keep active notes, API keys, and reference screenshots pinned permanently above your browser or code editor. 100% offline local memory.</p>
 <div class="editorial-dark-actions">
 <a href="/download/" class="editorial-btn-coral">Download Free App →</a>
-<span class="editorial-dark-price">$5.99 Lifetime · No Subscriptions</span>
+<span class="editorial-dark-price">$2.00 Lifetime · No Subscriptions</span>
 </div>
 </div>'''
 

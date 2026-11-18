@@ -1,6 +1,6 @@
 # FloatBoard
 
-> FloatBoard is a lightweight, 100% offline desktop utility for Windows, macOS, and Linux that combines an always-on-top floating clipboard manager, floating sticky notes, and a visual image reference board. Sold as a $5.99 lifetime license with no recurring subscriptions.
+> FloatBoard is a lightweight, 100% offline desktop utility for Windows, macOS, and Linux that combines an always-on-top floating clipboard manager, floating sticky notes, and a visual image reference board. Sold as a $2.00 lifetime license with no recurring subscriptions.
 
 The main homepage is available at: [floatboard.xyz](https://floatboard.xyz/)
 
@@ -8,7 +8,7 @@ The main homepage is available at: [floatboard.xyz](https://floatboard.xyz/)
 
 - [Download FloatBoard](https://floatboard.xyz/download/): Direct native installers for Windows 10/11 (.exe), macOS (.zip), and Linux (.deb / .rpm / Flatpak / Snap).
 - [Clipboard Manager](https://floatboard.xyz/clipboard-manager.html): Multi-item clipboard history for text and images with instant copy, search, and pin.
-- [Pricing & License](https://floatboard.xyz/pricing.html): $5.99 one-time lifetime license. No subscriptions, offline activation, full privacy.
+- [Pricing & License](https://floatboard.xyz/pricing): $2.00 one-time lifetime license. No subscriptions, offline activation, full privacy.
 - [Web Pad](https://floatboard.xyz/web-pad/): In-browser scratchpad and quick note-taking pad without installation.
 - [Linux & Ubuntu](https://floatboard.xyz/linux/floating-clipboard-notes-ubuntu.html): Always-on-top floating clipboard and notes setup on Ubuntu and Debian-based Linux.
 

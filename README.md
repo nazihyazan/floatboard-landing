@@ -7,7 +7,7 @@
     <a href="https://floatboard.xyz"><img src="https://img.shields.io/badge/Website-Live-brightgreen?style=flat-square" alt="Website Status"></a>
     <a href="https://github.com/nazihyazan/floating_board"><img src="https://img.shields.io/badge/App_Repo-floating__board-blue?style=flat-square" alt="Main App Repository"></a>
     <a href="https://snapcraft.io/floatboard"><img src="https://img.shields.io/badge/Snapcraft-FloatBoard-82BEA0?style=flat-square" alt="Snapcraft Release"></a>
-    <img src="https://img.shields.io/badge/License-Proprietary%20%2F%20$5.99%20Lifetime-orange?style=flat-square" alt="License Model">
+    <img src="https://img.shields.io/badge/License-Proprietary%20%2F%20$2.00%20Lifetime-orange?style=flat-square" alt="License Model">
   </p>
 </div>
 
