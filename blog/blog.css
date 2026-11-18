@@ -39,10 +39,10 @@
 /* Alternative High-Contrast Cyber Theme (Toggled) */
 [data-theme="high-contrast"],
 body.high-contrast-theme {
-  --bg-page: #000cbd;
-  --theme-dark-bg: #000cbd;
-  --theme-primary: #000cbd;
-  --theme-primary-rgb: 0, 12, 189;
+  --bg-page: #050816;
+  --theme-dark-bg: #050816;
+  --theme-primary: #0267de;
+  --theme-primary-rgb: 2, 103, 222;
   --theme-secondary: #fb41c0;
   --theme-secondary-rgb: 251, 65, 192;
   --theme-accent: #fb41c0;
@@ -56,14 +56,19 @@ body.high-contrast-theme {
 }
 
 [data-theme="high-contrast"] body.blog-page,
+[data-theme="high-contrast"] body.guide-page,
 [data-theme="high-contrast"] .editorial-index-hero {
-  background-color: #000cbd !important;
+  background-color: transparent !important;
+}
+
+[data-theme="high-contrast"] body {
+  background-color: var(--bg-page) !important;
 }
 
 [data-theme="high-contrast"] .hero-glow-layer {
   background: 
-    radial-gradient(ellipse 750px 480px at 50% 65%, rgba(0, 12, 189, 0.65) 0%, transparent 75%),
-    radial-gradient(ellipse 850px 320px at 50% 100%, rgba(251, 65, 192, 0.45) 0%, transparent 70%) !important;
+    radial-gradient(ellipse 750px 480px at 50% 65%, rgba(2, 103, 222, 0.45) 0%, transparent 75%),
+    radial-gradient(ellipse 850px 320px at 50% 100%, rgba(251, 65, 192, 0.35) 0%, transparent 70%) !important;
 }
 
 [data-theme="high-contrast"] .hero-cta-pill,
@@ -357,11 +362,10 @@ body.blog-light-mode {
    ========================================================================== */
 .editorial-index-hero {
   position: relative;
-  background-color: var(--bg-page);
-  overflow: hidden;
+  background-color: transparent;
   padding: 96px 24px 80px;
   text-align: center;
-  border-bottom: 1px solid var(--border-subtle);
+  border-bottom: none;
 }
 
 /* Layer 1: Radial Glows */

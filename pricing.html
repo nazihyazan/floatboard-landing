@@ -154,14 +154,14 @@
     }
 
     .plan-card-pro {
-      background: radial-gradient(ellipse at top right, rgba(252, 121, 64, 0.09) 0%, rgba(2, 103, 222, 0.06) 45%, rgba(10, 15, 25, 0.9) 100%);
-      border: 1px solid rgba(252, 121, 64, 0.45);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), 0 0 35px rgba(252, 121, 64, 0.16);
+      background: radial-gradient(ellipse at top right, rgba(var(--theme-secondary-rgb), 0.09) 0%, rgba(var(--theme-primary-rgb), 0.06) 45%, rgba(10, 15, 25, 0.9) 100%);
+      border: 1px solid rgba(var(--theme-secondary-rgb), 0.45);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), 0 0 35px rgba(var(--theme-secondary-rgb), 0.16);
     }
 
     .plan-card-pro:hover {
-      border-color: rgba(252, 121, 64, 0.75);
-      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.7), 0 0 45px rgba(252, 121, 64, 0.25);
+      border-color: rgba(var(--theme-secondary-rgb), 0.75);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.7), 0 0 45px rgba(var(--theme-secondary-rgb), 0.25);
     }
 
     .popular-floating-badge {
@@ -169,7 +169,7 @@
       top: -14px;
       left: 50%;
       transform: translateX(-50%);
-      background: linear-gradient(135deg, #fc7940 0%, #ff5238 100%);
+      background: var(--theme-btn-gradient);
       color: #ffffff;
       padding: 6px 16px;
       border-radius: 9999px;
@@ -178,7 +178,7 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       font-family: 'JetBrains Mono', monospace;
-      box-shadow: 0 6px 20px rgba(252, 121, 64, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      box-shadow: 0 6px 20px rgba(var(--theme-secondary-rgb), 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.35);
       white-space: nowrap;
     }
 
@@ -203,8 +203,8 @@
 
     .badge-pro {
       color: var(--theme-secondary);
-      background: rgba(252, 121, 64, 0.12);
-      border: 1px solid rgba(252, 121, 64, 0.3);
+      background: rgba(var(--theme-secondary-rgb), 0.12);
+      border: 1px solid rgba(var(--theme-secondary-rgb), 0.3);
     }
 
     .plan-title {
@@ -293,16 +293,16 @@
     }
 
     .btn-pricing-pro {
-      background: linear-gradient(135deg, #fc7940 0%, #ff5238 100%);
+      background: var(--theme-btn-gradient);
       color: #ffffff;
       border: 1px solid rgba(255, 255, 255, 0.2);
-      box-shadow: 0 10px 28px rgba(252, 121, 64, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      box-shadow: 0 10px 28px rgba(var(--theme-secondary-rgb), 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.35);
     }
 
     .btn-pricing-pro:hover {
-      background: linear-gradient(135deg, #ff8c5a 0%, #fc7940 100%);
+      background: var(--theme-btn-hover);
       transform: translateY(-2px);
-      box-shadow: 0 16px 36px rgba(252, 121, 64, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      box-shadow: 0 16px 36px rgba(var(--theme-secondary-rgb), 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.45);
       color: #ffffff;
     }
 
@@ -354,7 +354,7 @@
     }
 
     .plan-card-pro .feature-check-icon {
-      color: #fc7940;
+      color: var(--theme-secondary);
     }
 
     /* Trust & Guarantee Strip */
@@ -384,8 +384,8 @@
       height: 42px;
       margin: 0 auto 12px;
       border-radius: 10px;
-      background: rgba(252, 121, 64, 0.1);
-      border: 1px solid rgba(252, 121, 64, 0.25);
+      background: rgba(var(--theme-secondary-rgb), 0.1);
+      border: 1px solid rgba(var(--theme-secondary-rgb), 0.25);
       display: flex;
       align-items: center;
       justify-content: center;
