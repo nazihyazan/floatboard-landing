@@ -1619,5 +1619,322 @@
       "FloatBoard stays locked on top of 3D modeling and CAD tools without window switching.",
       "Lightweight, 100% offline alternative to heavy desktop moodboard apps."
     ]
+  },
+  {
+    "slug": "extract-text-from-image-online-no-upload-ocr",
+    "related_slugs": [
+      "copy-text-from-screenshot-windows",
+      "screenshot-and-copy-text-from-screen-windows-11",
+      "code-snippets-and-screenshots",
+      "compare-two-images-side-by-side-pixel-diff-online"
+    ],
+    "title": "Extract Text from Any Screenshot Online Without Uploads (Private OCR)",
+    "description": "Copy text from Snipping Tool screenshots, stack traces, and photos right in your browser on Windows 10, Mac, or Linux with zero server uploads.",
+    "category": "Browser OCR // Privacy Tool",
+    "image": "online-screenshot-ocr-tool-demo.jpg",
+    "alt": "FloatBoard TextGrab online browser OCR workspace extracting specification text beside the source screenshot",
+    "caption": "Screenshot of FloatBoard's client-side OCR tool running in-browser WebAssembly to extract editable text without uploading images to a remote server.",
+    "date": "2026-12-01",
+    "modified": "2026-12-01",
+    "audience": "clipboard",
+    "tags": [
+      "extract text from image online",
+      "copy text from snipping tool windows 10",
+      "screenshot to text no upload",
+      "private browser ocr tool"
+    ],
+    "quick_answer": [
+      "Capture any region with Win + Shift + S (Windows 10/11) or Cmd + Shift + 4 (Mac), or drag an image file from Linux.",
+      "Open FloatBoard's free online screenshot OCR tool and press Ctrl + V (Cmd + V) to recognize characters locally in browser RAM.",
+      "Copy clean text in one click, save as .txt, or pin the original screenshot beside your editor using FloatBoard Desktop."
+    ],
+    "intro": "If you still use Windows 10 Snipping Tool, Linux, or an older browser workflow without built-in desktop Text Actions, pulling text out of screenshots usually pushes users toward ad-covered web converters that upload screenshots to unknown servers. Client-side WebAssembly OCR solves both problems: copy error logs, SQL queries, invoices, or documentation straight from your clipboard without ever transmitting a pixel off your machine.",
+    "sections": [
+      {
+        "id": "why-cloud-ocr-risks-work",
+        "title": "Why you should never upload work screenshots to cloud OCR sites",
+        "html": "<p>Quick screenshots during coding, accounting, or support tickets almost always contain sensitive context: internal staging URLs, customer emails, bearer tokens, invoice totals, or production database stack traces. Traditional online image-to-text tools upload that image file to a backend server before running recognition.</p><p>In contrast, <a href=\"/tools/extract-text-from-image/\">FloatBoard's free online OCR tool</a> loads an offline WebAssembly optical character recognition engine (Tesseract.js) directly inside your browser tab. Once loaded, all pixel decoding runs in local device RAM with zero server uploads.</p>"
+      },
+      {
+        "id": "windows10-mac-linux-ocr-steps",
+        "title": "Step-by-step: Copy text from Snipping Tool on Windows 10, Mac & Linux",
+        "html": "<ol><li><strong>Capture the screen area to your clipboard:</strong> Press <code>Win + Shift + S</code> on Windows 10/11, <code>Cmd + Control + Shift + 4</code> on macOS, or use Flameshot / GNOME Screenshot copied to clipboard on Linux.</li><li><strong>Paste straight into the browser workspace:</strong> Open <a href=\"/tools/extract-text-from-image/\">Extract Text from Image Online</a> and press <code>Ctrl + V</code> (or <code>Cmd + V</code>). No file saving or upload picker required.</li><li><strong>Clean or normalize the result:</strong> Inspect punctuation, hex values, or indentation right beside the source image. Switch multi-line wraps using <em>Single Line</em> or export directly with <em>Save as .txt</em>.</li><li><strong>Keep extracted code pinned while fixing the bug:</strong> When working inside an IDE or terminal, drop both the source screenshot and fixed snippet into <a href=\"/download/\">FloatBoard Desktop</a> so they stay visible above full-screen windows.</li></ol>"
+      },
+      {
+        "id": "ocr-accuracy-limits",
+        "title": "Realistic limits of browser OCR (and when to verify manually)",
+        "html": "<p>Browser-based WebAssembly OCR handles dark-mode code editors, terminal stack traces, PDF slides, and high-DPI screenshots well, while keeping private text off remote servers. However, optical recognition is never 100% infallible on blurry JPEG thumbnails, steep angled smartphone photos of paper documents, or cursive handwriting.</p><p>That is why keeping the source image side by side with the editable scratchpad matters: always spot-check visually similar characters like <code>0</code> vs <code>O</code>, <code>1</code> vs <code>l</code>, and <code>_</code> vs spaces before running extracted CLI commands. Need to capture text cleanly on Windows 11 with desktop verification as well? See our <a href=\"/blog/copy-text-from-screenshot-windows/\">desktop screenshot OCR verification guide</a>.</p>"
+      },
+      {
+        "id": "browser-ocr-to-desktop-board",
+        "title": "Moving from one-off browser OCR to an always-on-top clipboard workflow",
+        "html": "<p>A browser OCR tab handles quick one-off captures fast. When you repeatedly pull error text, hex tokens, and UI screenshots while debugging or reviewing PRs, switching back to a browser tab starts causing the same Alt-Tab friction. <a href=\"/pricing\">FloatBoard Desktop ($2.00 one-time lifetime license, with a free starter tier)</a> stays pinned above VS Code, terminals, and Figma offline, letting you hold recent text snippets alongside captured reference screenshots in one lightweight window.</p>"
+      },
+      {
+        "id": "online-ocr-faq",
+        "title": "Frequently asked questions about online screenshot OCR",
+        "html": "<h3>Does Windows 10 Snipping Tool have built-in text extraction?</h3><p>Classic Windows 10 Snipping Tool and Snip &amp; Sketch do not include Windows 11's built-in Text Actions OCR button. Pasting the screenshot into a private client-side browser OCR tool fills that gap without installing heavy desktop suites.</p><h3>Can I paste screenshots without saving PNG files to Desktop first?</h3><p>Yes. Copying a region directly to your clipboard and pressing Ctrl + V inside the FloatBoard TextGrab page extracts the text directly from memory.</p><h3>Is any screenshot data sent over the network during recognition?</h3><p>No. Once your browser loads the WebAssembly OCR script, image decoding happens strictly inside local browser memory.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "compare-two-images-side-by-side-pixel-diff-online",
+    "related_slugs": [
+      "compare-photos-side-by-side-windows",
+      "side-by-side-image-comparison-reference-board",
+      "shortlist-landscape-photos-for-website-hero",
+      "extract-text-from-image-online-no-upload-ocr"
+    ],
+    "title": "Compare Two Images Online with a Split Slider & Pixel Diff (Zero Uploads)",
+    "description": "Inspect before/after design changes, UI regressions, and color edits online using Side-by-Side view, Split Slider, and Pixel Diff with 100% browser privacy.",
+    "category": "UI QA & Design // Online Tool",
+    "image": "online-image-compare-slider-demo.jpg",
+    "alt": "FloatBoard DualView online image comparison tool active in Split Slider mode comparing two vehicle images",
+    "caption": "Screenshot of FloatBoard DualView showing interactive Split Slider comparison entirely inside HTML5 Canvas without server uploads.",
+    "date": "2026-12-01",
+    "modified": "2026-12-01",
+    "audience": "visual-references",
+    "tags": [
+      "compare two images online",
+      "before after image slider",
+      "pixel diff image comparison",
+      "side by side image checker"
+    ],
+    "quick_answer": [
+      "Open FloatBoard's free online image comparison tool and paste Screenshot A and Screenshot B directly with Ctrl + V or drag-and-drop.",
+      "Switch between Side-by-Side Dual View, interactive Split Slider, and Difference Diff overlay to spot subtle spacing, font, or color shifts.",
+      "All canvas rendering happens in browser memory with zero file uploads; use FloatBoard Desktop when you need approved references pinned above Figma or VS Code."
+    ],
+    "intro": "Frontend engineers verifying Figma-to-CSS fidelity, 3D artists comparing render passes, and photographers evaluating Lightroom exports often run into the same friction: switching browser tabs hides tiny 2px layout shifts or subtle shadow differences. Putting two images under a draggable before/after split slider or mathematical pixel difference overlay exposes regressions immediately—without sending proprietary mockups to cloud servers.",
+    "sections": [
+      {
+        "id": "three-comparison-modes-explained",
+        "title": "Choosing between Side-by-Side, Split Slider, and Pixel Difference Diff",
+        "html": "<p>Different visual checks call for different inspection views inside <a href=\"/tools/compare-images-online/\">FloatBoard DualView</a>:</p><ul><li><strong>Side-by-Side Dual View:</strong> Best when evaluating completely different compositions, competing hero photos, or two UI concepts simultaneously without overlap.</li><li><strong>Split Slider (Before / After Curtain):</strong> Ideal when Slot A and Slot B share the same frame—such as v1 vs v2 checkout cards, denoising passes, or JPEG vs WebP compression tests. Dragging the orange handle across identical regions makes font weight shifts and spacing jitter jump out immediately.</li><li><strong>Difference Diff Overlay:</strong> Computes per-pixel differences between Image A and Image B in HTML5 Canvas, highlighting even 1px margin misalignments or faint color shifts that the human eye misses in side-by-side viewing.</li></ul>"
+      },
+      {
+        "id": "ui-qa-figma-to-browser-workflow",
+        "title": "Fast UI QA workflow: Comparing Figma exports against live browser builds",
+        "html": "<ol><li><strong>Export the Figma frame at 1x or 2x PNG</strong> and drop it into <em>Slot A (Original)</em> on the <a href=\"/tools/compare-images-online/\">Compare Images Online</a> page.</li><li><strong>Capture your local build screenshot</strong> matching the viewport width using DevTools node screenshot or <code>Win + Shift + S</code>, then press <code>Ctrl + V</code> into <em>Slot B (Revision)</em>.</li><li><strong>Toggle Split Slider and Difference Diff:</strong> Check button padding, heading baseline height, and border radius alignment before filing fixes or committing CSS.</li><li><strong>Pin the approved benchmark on desktop:</strong> Once QA passes, keep final design tokens and approved hero references visible above your editor using our <a href=\"/blog/keep-design-tokens-and-mockups-visible-while-coding/\">Figma-to-VS Code pinning workflow</a> or <a href=\"/download/\">FloatBoard Desktop</a>.</li></ol>"
+      },
+      {
+        "id": "client-side-privacy-benefits",
+        "title": "Zero uploads mean NDA mockups stay strictly on your device",
+        "html": "<p>Uploading unreleased product UI, client architecture renders, or legal document scans to server-backed diff checkers creates compliance headaches. FloatBoard's comparison workspace renders through standard browser <code>FileReader</code> and HTML5 Canvas APIs in local RAM—zero bytes ever leave your computer.</p><p>Notice one realistic boundary: if two images have wildly different aspect ratios or pixel dimensions, Split Slider and Difference Diff reveal dimensional mismatches clearly, whereas Side-by-Side view lets you inspect differently cropped frames cleanly side by side. For persistent multi-image boards floating directly above Blender, Photoshop, or Premiere, review our <a href=\"/blog/side-by-side-image-comparison-reference-board/\">desktop side-by-side reference board guide</a>.</p>"
+      },
+      {
+        "id": "image-compare-online-faq",
+        "title": "Frequently asked questions about online image comparison",
+        "html": "<h3>How do I quickly spot 1px layout differences between two UI screenshots?</h3><p>Load both same-width screenshots into FloatBoard DualView and switch to Difference Diff mode; identical regions flatten while misaligned edges highlight immediately.</p><h3>Can I paste screenshots from clipboard without saving files?</h3><p>Yes. Pressing Ctrl + V (or Cmd + V on Mac) inserts copied screenshots straight into Slot A and Slot B.</p><h3>When should I use FloatBoard Desktop instead of the browser tool?</h3><p>Use the online tool for instant in-tab QA and before/after diffs; choose FloatBoard Desktop ($2.00 lifetime, with free tier on <a href=\"/pricing\">Pricing</a>) when you need reference images hovering always on top above full-screen creative tools.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "always-on-top-notepad-no-install-picture-in-picture",
+    "related_slugs": [
+      "how-to-pin-sticky-notes-always-on-top-windows-11",
+      "take-notes-while-watching-tutorials",
+      "keep-meeting-notes-visible-video-call",
+      "single-screen-multitasking-floating-board-vs-split-screen"
+    ],
+    "title": "Always-on-Top Notepad Without Installing Software (Browser Picture-in-Picture)",
+    "description": "Use Document Picture-in-Picture to float checklists, notes, and terminal commands above full-screen apps in Chrome or Edge without downloading software.",
+    "category": "No-Install Notes // WebPad",
+    "image": "webpad-floating-notes-pip-demo.jpg",
+    "alt": "FloatBoard WebPad interactive browser notepad showing formatting toolbar and Pop Out Always on Top button",
+    "caption": "Screenshot of FloatBoard WebPad running in-browser with localStorage persistence and Document Picture-in-Picture detachment.",
+    "date": "2026-12-01",
+    "modified": "2026-12-01",
+    "audience": "floating-notes",
+    "tags": [
+      "always on top notepad online",
+      "floating sticky notes no install",
+      "document picture in picture notepad",
+      "floating notes for pc"
+    ],
+    "quick_answer": [
+      "Open FloatBoard WebPad in Google Chrome, Microsoft Edge, or Brave (version 116+).",
+      "Write or paste your checklist, meeting talking points, or deploy commands inside the editor (auto-saved locally in browser storage).",
+      "Click 'Pop Out (Always on Top)' to detach an OS-level floating window above any app without admin rights or software installs."
+    ],
+    "intro": "On locked corporate Windows laptops, Chromebooks, or shared university machines, you often cannot install desktop utilities or browser extensions—yet you still need one checklist or staging command visible while typing inside another app. Modern Chromium browsers quietly ship a native feature called Document Picture-in-Picture that turns a lightweight web scratchpad into a real OS-level always-on-top floating window.",
+    "sections": [
+      {
+        "id": "how-document-pip-works",
+        "title": "How Document Picture-in-Picture creates a real floating window",
+        "html": "<p>For years, browser Picture-in-Picture only detached <code>&lt;video&gt;</code> players. The newer <strong>Document Picture-in-Picture API</strong> allows a webpage to spawn an interactive, resizable always-on-top OS window with live text inputs and formatting controls.</p><p>When you open <a href=\"/web-pad/\">FloatBoard WebPad</a> and click <strong>Pop Out (Always on Top)</strong>, your browser moves the active editor cleanly into that detached window. You can switch to VS Code, Google Docs, Zoom, Excel, or full-screen tutorials while keeping your checklist hovering in one corner—zero EXE installers, zero registry changes, and zero browser extensions required.</p>"
+      },
+      {
+        "id": "best-no-install-use-cases",
+        "title": "Best use cases for an online floating scratchpad",
+        "html": "<ul><li><strong>Locked enterprise machines:</strong> Keep deploy commands, support ticket numbers, or call scripts visible when IT policy blocks third-party installers.</li><li><strong>Chromebooks and browser-first workflows:</strong> Pin reading notes or essay outlines above Google Docs without splitting a small screen in half.</li><li><strong>Timed interviews and live demos:</strong> Note concise reminder bullet points in a small detached corner window (remember to share only a specific app window—not your entire screen—when presenting on calls).</li><li><strong>Quick formatted exports:</strong> Use WebPad's built-in Bold, Italic, Bullet List, Code block, and Checkbox buttons, then click <em>Save .txt</em> when finished.</li></ul>"
+      },
+      {
+        "id": "browser-support-and-desktop-limits",
+        "title": "Browser compatibility and where WebPad stops",
+        "html": "<p>Document Picture-in-Picture currently works in Chromium desktop browsers (<strong>Google Chrome 116+, Microsoft Edge 116+, Brave, and Opera</strong>). Firefox and Safari let you edit and auto-save notes inside a normal browser tab via <code>localStorage</code>, but they do not yet expose arbitrary HTML Picture-in-Picture pop-out windows.</p><p>Just as importantly, browser sandboxes cannot read your OS clipboard automatically in the background or stay running in the system tray if you close Chrome. When you work on your own computer and want automatic text/image clipboard capture, global hotkeys, and image reference cards above any app without keeping a browser open, compare <a href=\"/web-pad/\">WebPad</a> with <a href=\"/download/\">FloatBoard Desktop</a> (<a href=\"/pricing\">free tier or $2.00 lifetime</a>).</p>"
+      },
+      {
+        "id": "webpad-pip-faq",
+        "title": "Frequently asked questions about online floating notepads",
+        "html": "<h3>Are my notes uploaded anywhere when using FloatBoard WebPad?</h3><p>No. Every keystroke stays strictly in your browser's localStorage on your device with no login or server sync.</p><h3>Why doesn't the Pop Out button float in Safari or Firefox?</h3><p>Only Chromium-based browsers (Chrome, Edge, Brave, Opera 116+) currently support the Document Picture-in-Picture API for floating HTML windows. On Mac or Linux Firefox/Safari setups, use FloatBoard Desktop for system-wide always-on-top pinning.</p><h3>Can I pin screenshots inside WebPad?</h3><p>WebPad focuses on lightweight text, code blocks, and checklists. To pin screenshots and visual references always on top alongside text, download <a href=\"/download/\">FloatBoard Desktop</a>.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "best-offline-clipboard-manager-mac-no-subscription",
+    "related_slugs": [
+      "best-offline-clipboard-manager-windows-11",
+      "clear-copied-text-history-keep-working-set",
+      "code-snippets-and-screenshots",
+      "pin-ai-prompts-context-snippets-always-on-top"
+    ],
+    "title": "Best Offline Clipboard Manager for Mac Without Subscriptions or Cloud Sync",
+    "description": "Compare purely local macOS clipboard tools with zero cloud uploads or recurring fees, and see how to pin Mac snippets and screenshots always on top.",
+    "category": "macOS // Offline Clipboard",
+    "image": "mac-offline-clipboard-manager-demo.jpg",
+    "alt": "Illustrative dark FloatBoard desktop interface displaying pinned macOS SSH commands, Swift code snippets, hex colors, and image clips offline",
+    "caption": "Illustrative UI mockup of FloatBoard Desktop showing offline macOS text clips, code snippets, and pinned image references with zero cloud sync.",
+    "date": "2026-12-01",
+    "modified": "2026-12-01",
+    "audience": "clipboard",
+    "tags": [
+      "offline clipboard manager mac",
+      "mac clipboard manager no subscription",
+      "mac clipboard history privacy",
+      "always on top notes mac"
+    ],
+    "quick_answer": [
+      "macOS stores only your latest Cmd + C copy by default and sends Universal Clipboard over iCloud when Handoff is active.",
+      "Choose strictly local tools without cloud telemetry: Maccy or Flycut for menu-bar text history, or FloatBoard for visual image references plus pinned always-on-top notes.",
+      "FloatBoard offers a free starter tier on macOS and a one-time $2.00 lifetime upgrade across personal Mac, Windows, and Linux machines."
+    ],
+    "intro": "Unlike Windows 11's built-in Win + V history drawer, stock macOS still gives you a single clipboard slot unless you install third-party software—and enabling Apple's Universal Clipboard syncs copied snippets through iCloud when nearby devices share an Apple ID. Meanwhile, many popular Mac clipboard apps have moved to $10–$30 annual subscriptions or cloud-synced accounts. Here is how to build a fast, purely offline clipboard workflow on macOS without recurring fees.",
+    "sections": [
+      {
+        "id": "macos-clipboard-privacy-problem",
+        "title": "Why offline local storage matters on macOS",
+        "html": "<p>Software engineers in Xcode or VS Code, designers exporting Figma assets, and operations teams routinely copy `.env` secrets, SSH flags, customer addresses, and UI screenshots dozens of times per hour. Storing those clips in a third-party cloud database or letting an analytics-bundled helper watch your pasteboard creates needless exposure.</p><p>A trustworthy offline Mac clipboard workflow checks three boxes: zero network telemetry, local-only persistence on your SSD, and clear visibility when sensitive tokens stay pinned for active work.</p>"
+      },
+      {
+        "id": "offline-mac-clipboard-options",
+        "title": "Top offline clipboard options for Mac compared honestly",
+        "html": "<ul><li><strong>Maccy (Local menu-bar history):</strong> Open-source, keyboard-first macOS clipboard popup stored locally. Great if you want an unobtrusive menu-bar search list and never need notes or images hovering persistently above Xcode.</li><li><strong>Flycut (Text-only developer stack):</strong> Lightweight, completely free open-source text ring buffer for developers, though it lacks visual image previews and persistent floating pin boards.</li><li><strong>FloatBoard for macOS (Visual clipboard + always-on-top board):</strong> Pairs local text snippets and code blocks with visual screenshot/image tiles in an always-on-top floating window. Ideal when you do not just want to <em>paste</em> an old clip, you want to <em>read</em> an API response, color palette, or Figma reference above your editor without hunting through a menu-bar popup.</li></ul>"
+      },
+      {
+        "id": "one-time-license-vs-subscriptions",
+        "title": "Avoiding subscription creep across Mac, Windows, and Linux",
+        "html": "<p>Utility apps rarely justify paying monthly forever. <a href=\"/download/\">FloatBoard Desktop</a> runs locally across macOS, Windows 10/11, and Linux with zero cloud accounts. You can start on the free tier immediately or unlock unlimited floating boards, notes, image slots, and global hotkeys with a single <a href=\"/pricing\">$2.00 lifetime license</a>—one personal key covers your MacBook alongside any desktop Windows or Linux machine you own.</p><p>Working purely on a Mac browser and need quick text recognition on a screenshot first? Pair it with our <a href=\"/tools/extract-text-from-image/\">client-side online OCR tool</a> for zero-upload text capture.</p>"
+      },
+      {
+        "id": "mac-clipboard-faq",
+        "title": "Frequently asked questions about Mac offline clipboard tools",
+        "html": "<h3>Does macOS have a built-in clipboard history shortcut like Win + V?</h3><p>Not natively across the system. Finder includes 'Show Clipboard' in its Edit menu, which only previews the single most recent copied item rather than searchable multi-item history.</p><h3>Is FloatBoard free on Mac without a subscription?</h3><p>Yes. FloatBoard includes a free tier with zero recurring fees, and an optional $2.00 one-time lifetime upgrade unlocks unlimited boards, notes, images, and global hotkeys on Mac, Windows, and Linux.</p><h3>Can FloatBoard stay floating above fullscreen or split Mac workspaces?</h3><p>Yes. Toggle the pin control in FloatBoard to keep notes, terminal snippets, and reference images always on top of active windows while working.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "single-screen-multitasking-floating-board-vs-split-screen",
+    "related_slugs": [
+      "always-on-top-floating-notes-developers-multitasking",
+      "take-notes-while-watching-tutorials",
+      "always-on-top-notepad-no-install-picture-in-picture",
+      "pin-ai-prompts-context-snippets-always-on-top"
+    ],
+    "title": "Single-Screen Multitasking: Why Floating Boards Beat 50/50 Split Screen",
+    "description": "Stop cramping your IDE, Figma canvas, or spreadsheet on a 14-inch laptop. Learn when compact always-on-top cards outperform 50/50 OS split screen.",
+    "category": "Laptop Productivity // Workflow",
+    "image": "single-screen-floating-vs-split-demo.jpg",
+    "alt": "Illustrative diagram comparing cramped 50/50 OS split screen against a maximized editor paired with a compact pinned FloatBoard card",
+    "caption": "Illustrative layout comparison: 50/50 split screen shrinks your code editor in half, while a compact always-on-top card preserves 100% horizontal viewport width.",
+    "date": "2026-12-01",
+    "modified": "2026-12-01",
+    "audience": "floating-notes",
+    "tags": [
+      "single screen multitasking",
+      "floating notes for laptop",
+      "split screen alternative",
+      "always on top productivity"
+    ],
+    "quick_answer": [
+      "50/50 split screen wastes half of a 13-to-15 inch laptop display on browser margins just to read five lines of notes or one reference image.",
+      "Keep your primary app (IDE, Figma, Excel, Blender) maximized at 100% width and pin only active specs inside a small always-on-top FloatBoard corner window.",
+      "Use 50/50 tiling only when actively typing/editing inside both documents simultaneously."
+    ],
+    "intro": "When traveling, working from a cafe, or docking onto a single 14-inch laptop display without an external monitor, almost everyone reaches for Windows Snap (Win + Left/Right) or macOS Tile Window. Five minutes later, your code editor wraps lines awkwardly, Figma panels collapse, and half your screen is occupied by a browser tab whose margins are mostly empty whitespace.",
+    "sections": [
+      {
+        "id": "asymmetric-reference-problem",
+        "title": "Why 50/50 split screen breaks down on small laptop displays",
+        "html": "<p>Desktop multitasking rarely requires two equal-sized applications. Nine times out of ten, you are doing heavy editing in <strong>one</strong> primary workspace while glancing at a small piece of information from somewhere else: a terminal command, hex palette, SQL table schema, call agenda, or reference crop.</p><p>Splitting a 1280px–1512px laptop screen cleanly down the middle punishes the primary app with a 640px column simply to display 250px worth of active reference data.</p>"
+      },
+      {
+        "id": "compact-corner-overlay-rule",
+        "title": "The 100% Canvas + 20% Pinned Overlay rule",
+        "html": "<ol><li><strong>Maximize your core work window:</strong> Keep your IDE, spreadsheet, drawing canvas, or browser full-width so horizontal toolbars, inspector panels, and long code lines stay uncramped.</li><li><strong>Extract only the active 3–5 facts into a floating board:</strong> Drop your endpoint URL, color hex tokens, or single reference screenshot into <a href=\"/download/\">FloatBoard</a> (or <a href=\"/web-pad/\">WebPad</a> in Chromium browsers) and resize it into a compact corner rectangle.</li><li><strong>Park it over dead whitespace:</strong> Nearly every maximized app has low-activity regions—the bottom-right of a terminal, empty grid margin in Figma, or blank sidebar space in Word—where an always-on-top card fits cleanly without hiding active work.</li><li><strong>Use OS tiling only for dual editing:</strong> Keep 50/50 split screen strictly for jobs where you actively type and scroll inside both windows at the same time, such as side-by-side git merge reviews or cross-referencing two long PDFs.</li></ol>"
+      },
+      {
+        "id": "clipboard-plus-overlay-combo",
+        "title": "Combining visual clipboard memory with single-screen focus",
+        "html": "<p>Even better than dragging windows around repeatedly: let your floating board double as your short-term clipboard cache. When switching between a tutorial video, API documentation, and your editor, copy commands directly onto your board once rather than leaving four minimized browser tabs cluttering <code>Alt + Tab</code>.</p><p>Explore how this fits alongside <a href=\"/clipboard-manager\">FloatBoard's floating clipboard manager</a> or try a quick no-install session right in Chrome with <a href=\"/web-pad/\">FloatBoard WebPad</a>. When ready for unlimited boards and system-wide hotkeys, unlock lifetime access for a single <a href=\"/pricing\">$2.00 license</a>.</p>"
+      },
+      {
+        "id": "single-screen-faq",
+        "title": "Frequently asked questions about single-screen laptop multitasking",
+        "html": "<h3>Should I disable Windows Snap or macOS tiling completely?</h3><p>No. Split screen remains great when actively scrolling and editing inside two wide documents simultaneously. Floating always-on-top cards win whenever one app is primary and the second window only holds quick reference text or images.</p><h3>Can I hide or toggle FloatBoard quickly on a small laptop screen?</h3><p>Yes. FloatBoard Desktop includes global desktop hotkeys so you can summon or tuck away your floating board instantly without touching the mouse.</p><h3>Is there a browser-only option if I cannot install apps on my work laptop?</h3><p>Yes. Use <a href=\"/web-pad/\">FloatBoard WebPad</a> in Chrome or Edge 116+ to float a small Document Picture-in-Picture notepad without installing software.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "pin-ai-prompts-context-snippets-always-on-top",
+    "related_slugs": [
+      "always-on-top-floating-notes-developers-multitasking",
+      "clear-copied-text-history-keep-working-set",
+      "best-offline-clipboard-manager-mac-no-subscription",
+      "single-screen-multitasking-floating-board-vs-split-screen"
+    ],
+    "title": "Pin AI Prompts, System Rules & Context Snippets Always on Top While Coding",
+    "description": "Stop overwriting reusable ChatGPT, Claude, and Cursor prompts in your clipboard. Keep strict prompt templates, JSON schemas, and curl tests floating on top.",
+    "category": "AI Workflows // Prompt Scratchpad",
+    "image": "ai-prompt-library-scratchpad-demo.jpg",
+    "alt": "Illustrative dark FloatBoard desktop board holding pinned AI system rules, JSON response schemas, refactoring prompts, and curl payloads",
+    "caption": "Illustrative layout of FloatBoard holding four reusable AI engineering cards—system constraints, JSON schemas, refactoring prompts, and test payloads—pinned above an IDE.",
+    "date": "2026-12-01",
+    "modified": "2026-12-01",
+    "audience": "floating-notes",
+    "tags": [
+      "ai prompt scratchpad",
+      "pin chatgpt prompts always on top",
+      "developer context snippets",
+      "clipboard overwrites coding"
+    ],
+    "quick_answer": [
+      "Every time you copy a compiler error or file diff to paste into an AI chat, your previous prompt template gets pushed down or lost.",
+      "Keep 3–5 active prompt blocks, output JSON schemas, and coding constraints pinned inside an offline FloatBoard card hovering beside your IDE and AI browser tab.",
+      "Copy straight from FloatBoard in one click without digging through old chat threads or syncing prompts to cloud snippet tools."
+    ],
+    "intro": "Developers using ChatGPT, Claude, Gemini, or AI code editors quickly hit an annoying loop: you craft a precise refactoring prompt or strict JSON output schema, copy a stack trace from your terminal to paste right after it, and overwrite the prompt on your clipboard. Digging back up through old chats or switching over to Notion breaks flow dozens of times a day.",
+    "sections": [
+      {
+        "id": "clipboard-thrashing-with-ai",
+        "title": "The clipboard overwrite trap in AI-assisted workflows",
+        "html": "<p>AI workflows turn your clipboard into a bottleneck because you constantly interleave three separate inputs: <strong>role/style instructions</strong>, <strong>source code or terminal error text</strong>, and <strong>expected output constraints</strong>. Standard single-slot clipboards erase your reusable instructions the second you highlight an error log.</p><p>Instead of rewriting prompts from memory or trusting an online extension with proprietary repo rules, keep an active scratchpad floating directly beside both your browser and terminal.</p>"
+      },
+      {
+        "id": "four-cards-to-pin-on-board",
+        "title": "Four high-leverage AI cards worth keeping pinned during a sprint",
+        "html": "<ul><li><strong>1. Strict Review / Code Style Constraint:</strong> A 5-line instruction enforcing your repo conventions (early returns, exact diff format, no invented dependencies) ready to copy above every new session.</li><li><strong>2. Output JSON Schema or SQL Format:</strong> Keep exact response keys and field types visible so you catch malformed model output immediately without scrolling back to message #1.</li><li><strong>3. Domain-Specific Refactoring Prompt:</strong> Reusable prompts for unit test edge cases, SQL query optimization, or commit message formatting.</li><li><strong>4. Reference Screenshot / UI Target:</strong> When asking multimodal models to build or audit UI layouts, pin the target visual crop right beside your code editor alongside quick <a href=\"/tools/compare-images-online/\">pixel diff checks</a>.</li></ul>"
+      },
+      {
+        "id": "offline-security-over-cloud-prompt-managers",
+        "title": "Keep internal project rules 100% offline",
+        "html": "<p>Cloud prompt managers and team snippet extensions store internal architecture notes, test API payloads, and proprietary prompt tuning on third-party servers. Storing your active prompt scratchpad inside <a href=\"/download/\">FloatBoard Desktop</a> keeps everything strictly local on Windows, Mac, or Linux with zero cloud accounts or telemetry.</p><p>Need a quick temporary prompt tray in Chrome or Edge without installing anything? Open <a href=\"/web-pad/\">FloatBoard WebPad</a> and pop it out with Document Picture-in-Picture, or see our <a href=\"/blog/clear-copied-text-history-keep-working-set/\">working set preservation guide</a> to keep critical text safe while clearing old clipboard noise.</p>"
+      },
+      {
+        "id": "ai-prompt-scratchpad-faq",
+        "title": "Frequently asked questions about pinning AI prompts",
+        "html": "<h3>Why not just store reusable AI prompts inside a browser bookmark or Notion page?</h3><p>Full knowledge bases are great for long-term archives, but switching tabs or waiting for cloud pages to load breaks rhythm during rapid edit-test-prompt loops. An always-on-top card puts active prompts one click away without leaving your IDE.</p><h3>Can I pin both prompt text and target UI screenshots together?</h3><p>Yes. FloatBoard Desktop holds formatted text snippets and image references side by side inside one floating board.</p><h3>How much does FloatBoard cost for unlimited prompt boards?</h3><p>FloatBoard includes a free tier and a single one-time <a href=\"/pricing\">$2.00 lifetime license</a> with no monthly subscriptions.</p>"
+      }
+    ]
   }
 ]

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pin AI Prompts, System Rules &amp; Context Snippets Always on Top While Coding</title><meta name="description" content="Stop overwriting reusable ChatGPT, Claude, and Cursor prompts in your clipboard. Keep strict prompt templates, JSON schemas, and curl tests floating on top.">
+<link rel="canonical" href="https://floatboard.xyz/blog/pin-ai-prompts-context-snippets-always-on-top/"><link rel="icon" href="/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/blog.css?v=20261119">
+<meta property="og:type" content="article"><meta property="og:site_name" content="FloatBoard"><meta property="og:title" content="Pin AI Prompts, System Rules &amp; Context Snippets Always on Top While Coding"><meta property="og:description" content="Stop overwriting reusable ChatGPT, Claude, and Cursor prompts in your clipboard. Keep strict prompt templates, JSON schemas, and curl tests floating on top."><meta property="og:url" content="https://floatboard.xyz/blog/pin-ai-prompts-context-snippets-always-on-top/"><meta property="og:image" content="https://floatboard.xyz/blog/assets/ai-prompt-library-scratchpad-demo.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pin AI Prompts, System Rules &amp; Context Snippets Always on Top While Coding"><meta name="twitter:description" content="Stop overwriting reusable ChatGPT, Claude, and Cursor prompts in your clipboard. Keep strict prompt templates, JSON schemas, and curl tests floating on top."><meta name="twitter:image" content="https://floatboard.xyz/blog/assets/ai-prompt-library-scratchpad-demo.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Pin AI Prompts, System Rules & Context Snippets Always on Top While Coding", "description": "Stop overwriting reusable ChatGPT, Claude, and Cursor prompts in your clipboard. Keep strict prompt templates, JSON schemas, and curl tests floating on top.", "image": ["https://floatboard.xyz/blog/assets/ai-prompt-library-scratchpad-demo.jpg"], "datePublished": "2026-12-01", "dateModified": "2026-12-01", "mainEntityOfPage": "https://floatboard.xyz/blog/pin-ai-prompts-context-snippets-always-on-top/", "author": {"@type": "Organization", "name": "FloatBoard", "url": "https://floatboard.xyz/blog/about/"}, "publisher": {"@type": "Organization", "name": "FloatBoard", "url": "https://floatboard.xyz/"}, "keywords": ["ai prompt scratchpad", "pin chatgpt prompts always on top", "developer context snippets", "clipboard overwrites coding"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why not just store reusable AI prompts inside a browser bookmark or Notion page?", "acceptedAnswer": {"@type": "Answer", "text": "Full knowledge bases are great for long-term archives, but switching tabs or waiting for cloud pages to load breaks rhythm during rapid edit-test-prompt loops. An always-on-top card puts active prompts one click away without leaving your IDE."}}, {"@type": "Question", "name": "Can I pin both prompt text and target UI screenshots together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. FloatBoard Desktop holds formatted text snippets and image references side by side inside one floating board."}}, {"@type": "Question", "name": "How much does FloatBoard cost for unlimited prompt boards?", "acceptedAnswer": {"@type": "Answer", "text": "FloatBoard includes a free tier and a single one-time $2.00 lifetime license with no monthly subscriptions."}}]}]}</script>
+<style>
+:root, body.blog-page.uisavior-theme {
+  --theme-primary: #a855f7;
+  --theme-primary-rgb: 168, 85, 247;
+  --theme-secondary: #06b6d4;
+  --theme-secondary-rgb: 6, 182, 212;
+  --theme-accent: #ec4899;
+  --theme-accent-rgb: 236, 72, 153;
+  --theme-dark-bg: #05030b;
+  --theme-card-bg: rgba(20, 15, 34, 0.72);
+  --theme-btn-gradient: linear-gradient(135deg, #a855f7, #7e22ce);
+  --theme-btn-hover: linear-gradient(135deg, #c084fc, #a855f7);
+  --theme-cta-gradient: linear-gradient(135deg, #06b6d4 0%, #a855f7 100%);
+  --border-glow: rgba(168, 85, 247, 0.35);
+}
+body.blog-page.uisavior-theme {
+  background-color: #05030b !important;
+}
+.uisavior-aurora {
+  background: 
+    radial-gradient(circle at 50% -8%, rgba(168, 85, 247, 0.38) 0%, rgba(168, 85, 247, 0.08) 45%, transparent 72%),
+    radial-gradient(circle at 10% 25%, rgba(6, 182, 212, 0.22) 0%, transparent 48%),
+    radial-gradient(circle at 90% 28%, rgba(236, 72, 153, 0.18) 0%, transparent 48%),
+    radial-gradient(circle at 50% 68%, rgba(168, 85, 247, 0.15) 0%, transparent 60%) !important;
+}
+.uisavior-matrix {
+  background-image: radial-gradient(rgba(168, 85, 247, 0.2) 1.2px, transparent 1.2px) !important;
+}
+</style>
+</head><body class="blog-page uisavior-theme"><div class="uisavior-aurora"></div><div class="uisavior-matrix"></div><a class="skip-link" href="#main">Skip to content</a><aside class="editorial-top-announcement" aria-label="Product announcement">
+<span>FloatBoard 1.0 — 100% offline always-on-top floating notes &amp; clipboard manager.</span>
+<a href="/pricing">Get $2.00 lifetime license →</a>
+</aside><nav class="guide-nav floating-nav" aria-label="Main navigation">
+<div class="guide-nav-content">
+<a class="guide-brand" href="/">
+<span class="guide-logo-dot"></span>
+<span class="guide-brand-text">FloatBoard</span>
+</a>
+<div class="guide-nav-links">
+<a href="/">Overview</a>
+<a href="/tools/">Tools</a>
+<a href="/clipboard-manager">Clipboard</a>
+<a href="/compare/floatboard-vs-powertoys-always-on-top">vs PowerToys</a>
+<a href="/alternatives/pureref-with-text-and-clipboard">vs PureRef</a>
+<a href="/blog/">Editorial</a>
+<a href="/pricing">Pricing</a>
+</div>
+<div class="guide-nav-actions">
+<button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="Toggle High-Contrast Cyber Theme" title="Toggle theme">
+<span class="theme-dot default-dot" aria-hidden="true"></span>
+<span class="theme-dot contrast-dot" aria-hidden="true"></span>
+<span class="theme-toggle-label">Theme</span>
+</button>
+<a href="/download/" class="guide-nav-btn">Download Free</a>
+</div>
+</div>
+</nav><main id="main"><article class="editorial-wrapper">
+<header class="editorial-hero-header">
+<div class="editorial-badge-row">
+<span class="editorial-category-badge">AI Workflows // Prompt Scratchpad</span>
+<a href="/blog/" class="editorial-back-link">← All guides</a>
+</div>
+<h1 class="editorial-title">Pin AI Prompts, System Rules &amp; Context Snippets Always on Top While Coding</h1>
+<p class="editorial-intro-text">Developers using ChatGPT, Claude, Gemini, or AI code editors quickly hit an annoying loop: you craft a precise refactoring prompt or strict JSON output schema, copy a stack trace from your terminal to paste right after it, and overwrite the prompt on your clipboard. Digging back up through old chats or switching over to Notion breaks flow dozens of times a day.</p>
+<div class="editorial-meta-row">
+<span>By <a href="/blog/about/">FloatBoard</a></span>
+<span>·</span>
+<time datetime="2026-12-01">December 01, 2026</time>
+
+<span>·</span>
+<span>5 min read</span>
+</div>
+</header>
+<figure class="editorial-hero-figure uisavior-mockup-window">
+<div class="uisavior-mockup-header">
+<div class="uisavior-mockup-dots">
+<span class="uisavior-dot r"></span>
+<span class="uisavior-dot y"></span>
+<span class="uisavior-dot g"></span>
+</div>
+<div class="uisavior-mockup-title">
+<span class="active-indicator"></span>
+<span>FloatBoard Native · AI Workflows // Prompt Scratchpad</span>
+</div>
+<span class="uisavior-mockup-badge">ACTIVE BOARD</span>
+</div>
+<div class="uisavior-mockup-body">
+<img src="/blog/assets/ai-prompt-library-scratchpad-demo.jpg" width="1200" height="675" alt="Illustrative dark FloatBoard desktop board holding pinned AI system rules, JSON response schemas, refactoring prompts, and curl payloads" decoding="async" fetchpriority="high">
+</div>
+<figcaption class="uisavior-mockup-footer">
+<span>Illustrative layout of FloatBoard holding four reusable AI engineering cards—system constraints, JSON schemas, refactoring prompts, and test payloads—pinned above an IDE.</span>
+<span class="uisavior-tag">OFFLINE // 100% LOCAL</span>
+</figcaption>
+</figure>
+<div class="uisavior-chips-row">
+<div class="uisavior-chip">
+<div class="uisavior-chip-icon chip-accent-1">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+</div>
+<div class="uisavior-chip-content">
+<h4>Always-on-Top Scratchpad</h4>
+<p>Pin notes and reference crops above active full-screen applications</p>
+</div>
+</div>
+<div class="uisavior-chip">
+<div class="uisavior-chip-icon chip-accent-2">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+</div>
+<div class="uisavior-chip-content">
+<h4>100% Offline Local Storage</h4>
+<p>Never touches third-party cloud servers or telemetry analytics</p>
+</div>
+</div>
+</div>
+<div class="editorial-grid">
+<aside class="editorial-left-col" aria-label="Table of contents and app download">
+<div class="editorial-outline-box">
+<div class="editorial-outline-title">Outline</div>
+<ul class="editorial-outline-list">
+<li><a href="#clipboard-thrashing-with-ai">The clipboard overwrite trap in AI-assisted workflows</a></li><li><a href="#four-cards-to-pin-on-board">Four high-leverage AI cards worth keeping pinned during a sprint</a></li><li><a href="#offline-security-over-cloud-prompt-managers">Keep internal project rules 100% offline</a></li><li><a href="#ai-prompt-scratchpad-faq">Frequently asked questions about pinning AI prompts</a></li>
+</ul>
+</div>
+<div class="editorial-card-sidebar glass-cta-sidebar" aria-label="Download FloatBoard desktop app">
+<div class="sidebar-mockup-preview">
+<div class="sidebar-mockup-header">
+<div class="uisavior-mockup-dots"><span class="uisavior-dot r"></span><span class="uisavior-dot y"></span><span class="uisavior-dot g"></span></div>
+<span class="sidebar-mockup-tag">ALWAYS ON TOP</span>
+</div>
+<div class="sidebar-preview-frame">
+<video class="guide-demo sidebar-loop-video" width="480" height="270" autoplay muted loop playsinline controls preload="none" poster="/blog/assets/gif-1-poster.jpg" aria-label="5-second looping preview of FloatBoard pinned above desktop workspace">
+<source src="/blog/assets/gif-1-demo.mp4" type="video/mp4">
+</video>
+</div>
+</div>
+<div class="editorial-sidebar-brand">
+<img src="/icon.png" width="32" height="32" alt="FloatBoard icon" class="guide-brand-icon">
+<div>
+<h4 class="editorial-sidebar-title">FloatBoard Desktop</h4>
+<p class="editorial-sidebar-sub">Windows, macOS &amp; Linux</p>
+</div>
+</div>
+<p class="editorial-sidebar-desc">Eliminate the Alt-Tab tax. Keep active clipboard clips, code snippets, and reference images pinned permanently in a transparent floating board.</p>
+<a href="/download/" class="sidebar-cta-btn">Download Free App →</a>
+<div class="sidebar-guarantee-row">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+<span>100% Offline · $2.00 Lifetime · No Subscriptions</span>
+</div>
+</div>
+</aside>
+<div class="editorial-content-col">
+<div class="editorial-quick-answer">
+<div class="editorial-quick-title"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg> <span>Quick Workflow Summary (TL;DR)</span></div>
+<ol class="editorial-quick-steps"><li>Every time you copy a compiler error or file diff to paste into an AI chat, your previous prompt template gets pushed down or lost.</li><li>Keep 3–5 active prompt blocks, output JSON schemas, and coding constraints pinned inside an offline FloatBoard card hovering beside your IDE and AI browser tab.</li><li>Copy straight from FloatBoard in one click without digging through old chat threads or syncing prompts to cloud snippet tools.</li></ol>
+</div>
+<div class="editorial-article-sheet">
+<div class="editorial-article-body">
+<section aria-labelledby="clipboard-thrashing-with-ai"><h2 id="clipboard-thrashing-with-ai">The clipboard overwrite trap in AI-assisted workflows</h2><p>AI workflows turn your clipboard into a bottleneck because you constantly interleave three separate inputs: <strong>role/style instructions</strong>, <strong>source code or terminal error text</strong>, and <strong>expected output constraints</strong>. Standard single-slot clipboards erase your reusable instructions the second you highlight an error log.</p><p>Instead of rewriting prompts from memory or trusting an online extension with proprietary repo rules, keep an active scratchpad floating directly beside both your browser and terminal.</p></section><section aria-labelledby="four-cards-to-pin-on-board"><h2 id="four-cards-to-pin-on-board">Four high-leverage AI cards worth keeping pinned during a sprint</h2><ul><li><strong>1. Strict Review / Code Style Constraint:</strong> A 5-line instruction enforcing your repo conventions (early returns, exact diff format, no invented dependencies) ready to copy above every new session.</li><li><strong>2. Output JSON Schema or SQL Format:</strong> Keep exact response keys and field types visible so you catch malformed model output immediately without scrolling back to message #1.</li><li><strong>3. Domain-Specific Refactoring Prompt:</strong> Reusable prompts for unit test edge cases, SQL query optimization, or commit message formatting.</li><li><strong>4. Reference Screenshot / UI Target:</strong> When asking multimodal models to build or audit UI layouts, pin the target visual crop right beside your code editor alongside quick <a href="/tools/compare-images-online/">pixel diff checks</a>.</li></ul></section><div class="editorial-dark-card" aria-label="Product showcase">
+<h3 class="editorial-dark-heading">FLOATBOARD.</h3>
+<p class="editorial-dark-sub">Stop paying the Alt-Tab tax. Keep active notes, API keys, and reference screenshots pinned permanently above your browser or code editor. 100% offline local memory.</p>
+<div class="editorial-dark-actions">
+<a href="/download/" class="editorial-btn-coral">Download Free App →</a>
+<span class="editorial-dark-price">$2.00 Lifetime · No Subscriptions</span>
+</div>
+</div><section aria-labelledby="offline-security-over-cloud-prompt-managers"><h2 id="offline-security-over-cloud-prompt-managers">Keep internal project rules 100% offline</h2><p>Cloud prompt managers and team snippet extensions store internal architecture notes, test API payloads, and proprietary prompt tuning on third-party servers. Storing your active prompt scratchpad inside <a href="/download/">FloatBoard Desktop</a> keeps everything strictly local on Windows, Mac, or Linux with zero cloud accounts or telemetry.</p><p>Need a quick temporary prompt tray in Chrome or Edge without installing anything? Open <a href="/web-pad/">FloatBoard WebPad</a> and pop it out with Document Picture-in-Picture, or see our <a href="/blog/clear-copied-text-history-keep-working-set/">working set preservation guide</a> to keep critical text safe while clearing old clipboard noise.</p></section><section aria-labelledby="ai-prompt-scratchpad-faq"><h2 id="ai-prompt-scratchpad-faq">Frequently asked questions about pinning AI prompts</h2><h3>Why not just store reusable AI prompts inside a browser bookmark or Notion page?</h3><p>Full knowledge bases are great for long-term archives, but switching tabs or waiting for cloud pages to load breaks rhythm during rapid edit-test-prompt loops. An always-on-top card puts active prompts one click away without leaving your IDE.</p><h3>Can I pin both prompt text and target UI screenshots together?</h3><p>Yes. FloatBoard Desktop holds formatted text snippets and image references side by side inside one floating board.</p><h3>How much does FloatBoard cost for unlimited prompt boards?</h3><p>FloatBoard includes a free tier and a single one-time <a href="/pricing">$2.00 lifetime license</a> with no monthly subscriptions.</p></section>
+</div>
+</div>
+<section class="editorial-related-section">
+<h2>Related Guides &amp; Workflows</h2>
+<div class="editorial-related-grid">
+<a href="/blog/always-on-top-floating-notes-developers-multitasking/" class="editorial-related-card"><span>Developers // Multitasking Focus</span><h3>Always on Top Windows 11 &amp; Mac: Pin Any Note, Window or Code Snippet</h3></a><a href="/blog/clear-copied-text-history-keep-working-set/" class="editorial-related-card"><span>Windows &amp; Linux // Privacy</span><h3>How to Save Critical Notes to a Floating Board Before Clearing Clipboard History</h3></a><a href="/blog/best-offline-clipboard-manager-mac-no-subscription/" class="editorial-related-card"><span>macOS // Offline Clipboard</span><h3>Best Offline Clipboard Manager for Mac Without Subscriptions or Cloud Sync</h3></a><a href="/blog/single-screen-multitasking-floating-board-vs-split-screen/" class="editorial-related-card"><span>Laptop Productivity // Workflow</span><h3>Single-Screen Multitasking: Why Floating Boards Beat 50/50 Split Screen</h3></a>
+</div>
+</section>
+</div>
+</div>
+</article></main><footer class="guide-footer"><a href="/">FloatBoard</a><a href="/tools/">Free Tools</a><a href="/tools/compare-images-online/">Compare Images</a><a href="/tools/extract-text-from-image/">Screen OCR</a><a href="/clipboard-manager">Clipboard Manager</a><a href="/download/">Download App</a><a href="/compare/floatboard-vs-powertoys-always-on-top">vs PowerToys</a><a href="/alternatives/pureref-with-text-and-clipboard">vs PureRef</a><a href="/alternatives/windows-sticky-notes-always-on-top">vs Sticky Notes</a><a href="/alternatives/ditto-copyq-visual-clipboard">vs Ditto</a><a href="/linux/floating-clipboard-notes-ubuntu">Linux Guide</a><a href="/web-pad/">Online WebPad</a><a href="/blog/about/">About Blog</a><a href="/pricing">Pricing</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></footer><script>
+(function(){
+  var stored = localStorage.getItem('fb_theme');
+  if (stored) {
+    document.documentElement.setAttribute('data-theme', stored);
+  }
+  document.addEventListener("DOMContentLoaded", function(){
+    var btn = document.getElementById("theme-toggle");
+    if (btn) {
+      btn.addEventListener("click", function(){
+        var cur = document.documentElement.getAttribute("data-theme");
+        var next = cur === "high-contrast" ? "default" : "high-contrast";
+        if (next === "default") {
+          document.documentElement.removeAttribute("data-theme");
+          localStorage.removeItem("fb_theme");
+        } else {
+          document.documentElement.setAttribute("data-theme", "high-contrast");
+          localStorage.setItem("fb_theme", "high-contrast");
+        }
+      });
+    }
+    var v = document.querySelector("video.guide-demo");
+    if (v) {
+      v.muted = true;
+      v.play().catch(function(){});
+    }
+  });
+})();
+</script><!-- 100% privacy-first analytics --><script data-collect-dnt="true" data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script></body></html>

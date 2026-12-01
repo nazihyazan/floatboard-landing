@@ -265,7 +265,7 @@ def page(path, title, description, body, schema, picture=None, palette=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/blog/blog.css?v=20261108">
+<link rel="stylesheet" href="/blog/blog.css?v=20261119">
 <meta property="og:type" content="{kind}"><meta property="og:site_name" content="FloatBoard"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{social}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{social}">
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False).replace('<', chr(92)+'u003c')}</script>
@@ -343,7 +343,7 @@ def get_filter_tags(p):
         tags.append('clipboard')
     if aud == 'visual-references' or 'pureref' in slug or 'image' in cat or 'photo' in cat or 'design' in cat or 'pureref' in cat or 'artist' in cat or 'moodboard' in cat:
         tags.append('visual-references')
-    if 'developer' in cat or 'coding' in cat or 'tokens' in slug or 'code' in slug or 'dev' in cat or 'figma' in cat or 'linux' in cat:
+    if 'developer' in cat or 'coding' in cat or 'tokens' in slug or 'code' in slug or 'dev' in cat or 'figma' in cat or 'linux' in cat or 'qa' in cat or 'ai' in cat or 'coding' in title:
         tags.append('developer')
     if aud == 'floating-notes' or 'notes' in cat or 'sticky' in slug or 'always on top' in title or 'teams' in cat or 'word' in cat or 'multitask' in cat:
         tags.append('floating-notes')
@@ -513,9 +513,10 @@ sec1_img = image(sec1_post, lazy=True)
 sec2_post = posts_by_slug['always-on-top-floating-notes-developers-multitasking']
 sec2_img = image(sec2_post, lazy=True)
 
-# Generate Bento Grid Cards for all 27 articles
+# Generate Bento Grid Cards (newest publication date first)
 all_bento_cards_html = []
-for p in posts:
+ordered_posts = [p for _, p in sorted(enumerate(posts), key=lambda pair: (pair[1].get('modified', pair[1]['date']), pair[1]['date'], pair[0]), reverse=True)]
+for p in ordered_posts:
     filter_tags = get_filter_tags(p)
     card_path = f"/blog/{p['slug']}/"
     card_img = image(p, lazy=True)
